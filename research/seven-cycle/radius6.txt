@@ -1,0 +1,6 @@
+removed=1 connected_unions=8 pools_with_enough_candidates=0 improvements=0
+removed=2 connected_unions=244 pools_with_enough_candidates=0 improvements=0
+removed=3 connected_unions=1984 pools_with_enough_candidates=51 improvements=0
+removed=4 connected_unions=12387 pools_with_enough_candidates=722 improvements=0
+removed=5 connected_unions=87291 pools_with_enough_candidates=7641 improvements=0
+removed=6 connected_unions=691126 pools_with_enough_candidates=77569 improvements=0
