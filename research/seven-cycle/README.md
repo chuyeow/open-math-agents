@@ -1,5 +1,9 @@
 # Shannon capacity of the seven-cycle
 
+## Verified 700-coordinate lower bound
+
+A modified version of Inan’s construction gives **Θ(C₇) ≥ 3.2588406089438499**, rounded down. Both constructions use 700 channel symbols. The new one carries about 4.57 more distinguishable messages per million. The exact count, construction and replay instructions are in the [700-coordinate certificate](bound-700/README.md).
+
 ## Exact question
 
 `ExactCapacity.lean` defines a zero-error code through Mathlib's independence number for the graph on words. Distinct words are confusable if in every coordinate the symbols are equal or neighbors on the cycle. Only positive block lengths enter the rates.
